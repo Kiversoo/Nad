@@ -1,0 +1,26 @@
+
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - OrderSystem</title>
+    <link rel="stylesheet" href="~/site.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Система заявок</h1>
+        <nav>
+            <a href="/">Заявки</a> |
+            <a href="/Orders/Create">Новая заявка</a>
+        </nav>
+        <hr />
+        <main role="main">
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>

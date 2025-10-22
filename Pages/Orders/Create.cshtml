@@ -1,0 +1,38 @@
+
+@page
+@model OrderSystem.Pages.Orders.CreateModel
+@{
+    ViewData["Title"] = "Новая заявка";
+}
+<h2>Новая заявка</h2>
+
+<form method="post">
+    <label>Партнёр:
+        <select name="partnerId">
+            @foreach (var p in Model.Partners)
+            {
+                <option value="@p.Id">@p.Name</option>
+            }
+        </select>
+    </label>
+    <hr />
+    <p>Укажите количество для нужных товаров (пустые/0 игнорируются)</p>
+    <table>
+        <tr><th>Товар</th><th>Базовая цена</th><th>Кол-во</th></tr>
+        @foreach (var prod in Model.Products)
+        {
+            <tr>
+                <td>@prod.Name (@prod.Unit)</td>
+                <td>@prod.BasePrice.ToString("F2")</td>
+                <td><input type="number" name="qty_@prod.Id" min="0" value="0" /></td>
+            </tr>
+        }
+    </table>
+    <br />
+    <button type="submit">Создать заявку</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Error))
+{
+    <p style="color:red">@Model.Error</p>
+}

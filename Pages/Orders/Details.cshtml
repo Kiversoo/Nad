@@ -1,0 +1,26 @@
+
+@page
+@model OrderSystem.Pages.Orders.DetailsModel
+@{
+    ViewData["Title"] = "Заявка";
+}
+<h2>Заявка #@Model.Order.Id</h2>
+<p>Партнёр: <b>@Model.Order.Partner.Name</b></p>
+<p>Дата: @Model.Order.CreatedAt.ToLocalTime()</p>
+
+<table>
+  <tr><th>Товар</th><th>Кол-во</th><th>Цена</th><th>Сумма</th></tr>
+  @foreach (var it in Model.Order.Items)
+  {
+      <tr>
+          <td>@it.Product.Name</td>
+          <td>@it.Quantity</td>
+          <td>@it.UnitPrice.ToString("F2")</td>
+          <td>@it.LineCost.ToString("F2")</td>
+      </tr>
+  }
+  <tr>
+    <td colspan="3"><b>Итого</b></td>
+    <td><b>@Model.Order.TotalCost.ToString("F2")</b></td>
+  </tr>
+</table>

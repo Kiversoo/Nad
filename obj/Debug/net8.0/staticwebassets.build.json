@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "vLgQhAqGEb6Si8Z8mOvmTXLgzIdRAUlrImkWsax/OK4=",
+  "Source": "OrderSystem",
+  "BasePath": "_content/OrderSystem",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "OrderSystem\\wwwroot",
+      "Source": "OrderSystem",
+      "ContentRoot": "C:\\Users\\shped\\OneDrive\\Рабочий стол\\OrderSystem\\wwwroot\\",
+      "BasePath": "_content/OrderSystem",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\shped\\OneDrive\\Рабочий стол\\OrderSystem\\wwwroot\\site.css",
+      "SourceId": "OrderSystem",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\shped\\OneDrive\\Рабочий стол\\OrderSystem\\wwwroot\\",
+      "BasePath": "_content/OrderSystem",
+      "RelativePath": "site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\site.css"
+    }
+  ]
+}
